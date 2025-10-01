@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fashion Fitting App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.cdnfonts.com/css/coolvetica" rel="stylesheet">
+
+   <style>
+
+    #splash {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #fff url("assets/bg-logo.svg") no-repeat center center;
+      background-size: contain;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      transition: opacity 1s ease;
+    }
+
+    #splash.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .container {
+      opacity: 0;
+      transition: opacity 1s ease;
+    }
+    .container.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+    <div id="splash"></div>
+  <div class="container">
+    <h1 class="title">Fashion Fitting App</h1>
+
+    <form id="fitting-form">
+      <div class="form-layout">
+        <div class="left-form">
+          <div class="section">
+            <label>Name: <input type="text" id="name" /></label>
+            <label>Phone Number: <input type="number" id="phone" /></label>
+          </div>
+
+          <div class="measurements">
+            <label>Lingkar Leher <input type="number" id="leher" /></label>
+            <label>Tinggi Panggul <input type="number" id="badan" /></label>
+            <label>Lingkar Badan <input type="number" id="pinggang" /></label>
+            <label>Lingkar Panggul <input type="number" id="muka" /></label>
+            <label>Lingkar Pinggang <input type="number" id="punggung" /></label>
+            <label>Panjang Blus <input type="number" id="panjangPunggung" /></label>
+            <label>Lebar Muka<input type="number" id="bahu" /></label>
+            <label>Tinggi/Jarak Dada <input type="number" id="tinggiDada" /></label>
+            <label>Panjang Bahu <input type="number" id="lkl" /></label>
+            <label>Siku-Siku/Siku <input type="number" id="siku" /></label>
+            <label>Lebar Punggung<input type="number" id="tangan" /></label>
+            <label>Panjang Rok <input type="number" id="tinggiPanggul" /></label>
+            <label>PJ Punggung<input type="number" id="lingkarPanggul" /></label>
+            <label>Tinggi Lutut <input type="number" id="blus" /></label>
+            <label>LKL<input type="number" id="tinggiLutut" /></label>
+            <label>Tinggi Duduk <input type="number" id="rokCelana" /></label>
+            <label>Panjang Tangan<input type="number" id="paha" /></label>
+            <label>Lingkar Paha <input type="number" id="tinggiDuduk" /></label>
+            <label>Lbw Tangan <input type="number" id="lutut" /></label>
+            <label>Lingkar Kaki <input type="number" id="kaki" /></label>
+          </div>
+
+         <div class="section">
+  <label>Fitting: <input type="date" id="fitting" /></label>
+
+</div>
+
+
+          <div class="keterangan">
+            <label>Tambah Keterangan:
+              <textarea id="keterangan" rows="6"></textarea>
+            </label>
+          </div>
+        </div>
+
+        <div class="right-canvas">
+          <canvas id="sketch-canvas" width="300" height="600"></canvas><br>
+          <div class="action-sketch">
+            <button type="button" id="undo">Undo</button>
+            <button type="button" id="downloadPng">Download PNG</button>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+
+
+  <script>
+    window.addEventListener("load", () => {
+      const splash = document.getElementById("splash");
+      const container = document.querySelector(".container");
+
+      setTimeout(() => {
+        splash.classList.add("hidden");
+        container.classList.add("show");
+      }, 1000); 
+    });
+  </script>
+
+  <script src="script.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Didot', 'Playfair Display', serif;
+  background: #fafafa;
+  color: #444;
+  margin: 0;
+  padding: 40px;
+  line-height: 1.7;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.25); 
+}
+
+
+h1 {
+  text-align: center;
+  color: #b38b00; 
+  font-size: 2.8rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 30px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+form {
+  margin-bottom: 30px;
+}
+
+label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  font-weight: 500;
+  font-size: 15px;
+  color: #555;
+}
+
+input, textarea {
+  padding: 10px 14px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 10px;
+  font-size: 14px;
+  flex: 1;
+  background: #fff;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #d4af37;
+  box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+}
+
+textarea {
+  resize: vertical;
+  width: 100%;
+}
+
+.section {
+  margin: 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.measurements {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 24px;
+}
+
+.keterangan {
+  margin-top: 24px;
+}
+
+button {
+  margin: 6px;
+  padding: 12px 28px;
+  font-size: 14px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: semi-bold;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #fceabb, #f8d57e, #d4af37);
+  color: #523e21ff;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.35);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #fff3c9, #f2c94c, #b38b00);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+  transform: translateY(-2px);
+}
+
+canvas {
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  background: #fff;
+  border-radius: 12px;
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  display: block;
+  box-shadow: inset 0 0 15px rgba(212, 175, 55, 0.1);
+}
+
+.form-layout {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.left-form {
+  flex: 2;
+}
+
+.right-canvas {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+@media (max-width: 768px) {
+  .form-layout {
+    flex-direction: column;
+  }
+  .measurements {
+    grid-template-columns: 1fr;
+  }
+}
+
+.action-sketch {
+  display: flex;
+  margin-top: 20px;
+}
